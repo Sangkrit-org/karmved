@@ -1,0 +1,21 @@
+# कर्मवेद · Karmved
+
+**अपना कर्म जानो, अपना कर्म करो**
+
+यह किण्डल पुस्तक *कर्मवेद* का साथी कोड-सङ्ग्रह है। पुस्तक "ॐ सांकृतम्" ई-पाठ्य पुस्तक श्रृंखला की छठी कड़ी है और बुद्धिवेद के तुरन्त बाद आती है; लेखक राजेन्द्र कुमार पाण्डेय, प्रकाशक सांकृत ([sangkrit.org](https://sangkrit.org))।
+
+Companion code for the Hindi Kindle book *Karmved*, part of the "Om Sangkritam" series by Rajendra Kumar Pandey ([sangkrit.org](https://sangkrit.org)).
+
+> घर में अभाव नहीं, बाहर का प्रभाव नहीं। · No lack within, no outside influence.
+
+## अध्याय · Chapters
+
+| अध्याय | क्या है |
+|---|---|
+| [अध्याय 2 : कर्मी : कर्मानुक्रम का सहायक](hindi/ch02) | बुद्धिवेद के निजी एआई सहायक में चारों सदाचारों की पञ्जी और सप्ताह का सार |
+
+यह कोड [बुद्धिवेद](https://github.com/Sangkrit-org/buddhived) के अध्याय 14 के `sahayak.py` पर बनता है, और अपने कम्प्यूटर पर Ollama के साथ चलता है। अपना एआई शिक्षक ॐ : [Sangkrit-org/om](https://github.com/Sangkrit-org/om)।
+
+## लाइसेंस · License
+
+कोड **MIT** लाइसेंस में है (`LICENSE`)। पुस्तक का पाठ इस रिपॉज़िटरी में नहीं है और उसके सर्वाधिकार सुरक्षित हैं। · Code is MIT-licensed; the book text is not included.
