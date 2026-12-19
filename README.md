@@ -16,6 +16,12 @@ Companion code for the Hindi Kindle book *Karmved*, part of the "Om Sangkritam" 
 
 यह कोड [बुद्धिवेद](https://github.com/Sangkrit-org/buddhived) के अध्याय 14 के `sahayak.py` पर बनता है, और अपने कम्प्यूटर पर Ollama के साथ चलता है। अपना एआई शिक्षक ॐ : [Sangkrit-org/om](https://github.com/Sangkrit-org/om)।
 
+## एआई शिक्षा प्रणाली ॐ · Part of Om
+
+यह भण्डार एआई शिक्षा प्रणाली "ॐ सांकृतम्" का भाग है। ग्यारह पुस्तकों की पूरी श्रृंखला का केन्द्र एआई शिक्षक ॐ है : [Sangkrit-org/om](https://github.com/Sangkrit-org/om)। कर्मवेद का संचालक सूत्र है : **सफलता का कर्मानुक्रम**।
+
+This repository is part of the AI education system "Om Sangkritam"; the hub of the whole eleven-book series is the AI teacher Om: [Sangkrit-org/om](https://github.com/Sangkrit-org/om).
+
 ## लाइसेंस · License
 
 कोड **MIT** लाइसेंस में है (`LICENSE`)। पुस्तक का पाठ इस रिपॉज़िटरी में नहीं है और उसके सर्वाधिकार सुरक्षित हैं। · Code is MIT-licensed; the book text is not included.
