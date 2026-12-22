@@ -1,3 +1,8 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Rajendra Kumar Pandey
+# Karmaveda, Chapter 27
+# https://github.com/Sangkrit-org/karmved
+
 from datetime import date
 
 bahi = [(date(2026, 12, 14), 450, "Ramesh"), (date(2026, 12, 14), 1200, "Suresh"),

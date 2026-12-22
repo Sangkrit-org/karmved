@@ -1,3 +1,8 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Rajendra Kumar Pandey
+# Karmaveda, Chapter 26
+# https://github.com/Sangkrit-org/karmved
+
 import re
 from collections import Counter
 

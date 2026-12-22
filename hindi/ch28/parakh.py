@@ -1,3 +1,8 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Rajendra Kumar Pandey
+# कर्मवेद : अध्याय 28
+# https://github.com/Sangkrit-org/karmved
+
 JANKARI = {"बजे": "दुकान सुबह 9 बजे खुलती है।",
            "रविवार": "रविवार को दुकान बन्द रहती है।"}
 

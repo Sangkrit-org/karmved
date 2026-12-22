@@ -1,3 +1,8 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Rajendra Kumar Pandey
+# कर्मवेद : अध्याय 25
+# https://github.com/Sangkrit-org/karmved
+
 def daam(ghante, mahine_ka_kharch, kaam_ke_ghante=80, jokhim=0.25):
     """घण्टे × अपने घण्टे की लागत, और अनुमान की भूल के लिए जगह"""
     dar = mahine_ka_kharch / kaam_ke_ghante

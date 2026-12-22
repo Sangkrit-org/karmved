@@ -1,3 +1,8 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Rajendra Kumar Pandey
+# Karmaveda, Chapter 28
+# https://github.com/Sangkrit-org/karmved
+
 JANKARI = {"open": "The shop opens at 9 in the morning.",
            "Sunday": "The shop is closed on Sundays."}
 
