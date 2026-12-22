@@ -13,6 +13,7 @@ Companion code for the Hindi Kindle book *Karmved*, part of the "Om Sangkritam" 
 | अध्याय | क्या है |
 |---|---|
 | [अध्याय 2 : कर्मी : कर्मानुक्रम का सहायक](hindi/ch02) | बुद्धिवेद के निजी एआई सहायक में चारों सदाचारों की पञ्जी और सप्ताह का सार |
+| [Chapter 2: Karmi: The Assistant of the Karma Sequence](english/ch02) | English version, for the English edition *Karmaveda*: a register of the four good conducts and a weekly summary, added to the `assistant.py` of Buddhiveda |
 
 यह कोड [बुद्धिवेद](https://github.com/Sangkrit-org/buddhived) के अध्याय 14 के `sahayak.py` पर बनता है, और अपने कम्प्यूटर पर Ollama के साथ चलता है। अपना एआई शिक्षक ॐ : [Sangkrit-org/om](https://github.com/Sangkrit-org/om)।
 
